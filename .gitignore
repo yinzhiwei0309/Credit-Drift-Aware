@@ -1,0 +1,38 @@
+# Data and experiment outputs
+/data/
+/outputs/
+/fonts/
+/notebooks/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Datasets, model files, and archives
+*.csv
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.tar
+*.gz
+
+# System files
+.DS_Store
+Thumbs.db
